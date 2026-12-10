@@ -61,6 +61,6 @@ Ingeniero en Tecnologías de la Información y desarrollador de software y hardw
 
 Abierto a colaborar en proyectos de **arquitectura de software, seguridad informática, automatización e integración hardware/software**.
 
-- 💼 **LinkedIn:** (https://linkedin.com/in/tu-usuario](https://www.linkedin.com/in/leonardo-loor-18a576194)
+- 💼 **LinkedIn:** (https://www.linkedin.com/in/leonardo-loor-18a576194)
 - 🌐 **Web / Portafolio:** (leonardoloor.com)
 - 📧 **Correo:** soporte@leonardoloor.com
